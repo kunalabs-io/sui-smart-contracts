@@ -15,7 +15,7 @@ env:
   # Bump deliberately. Verify locally with `./scripts/test.sh` before bumping.
   # `mainnet-X.Y.Z` and `testnet-X.Y.Z` are different builds even at the same
   # version number. Match the channel the team develops/tests against.
-  SUI_VERSION: mainnet-1.80.1
+  SUI_VERSION: mainnet-1.85.3
 
 jobs:
   test:
