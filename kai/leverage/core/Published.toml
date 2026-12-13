@@ -3,9 +3,9 @@
 # This file SHOULD be committed to source control
 
 [published.mainnet]
-toolchain-version = "1.81.1"
+toolchain-version = "1.85.3"
 chain-id = "35834a8a"
-published-at = "0xed2d91715c74fe7ec5a8d063cfe6bc21b90d9451c26eb90c03605b10fadd68dd"
+published-at = "0x13cf045128dbf96bff8f153118ff47f078186a8840524d00b23fb1907a9c9abc"
 original-id = "0x51e0ccce48f0763f98f1cb4856847c2e1531adacada99cdd7626ab999db57523"
-version = 21
+version = 22
 upgrade-capability = "0xc5354f7b8f1b0fc11b70114ab470b125cc36485bfd5ab0ac838aece8876a68fa"
