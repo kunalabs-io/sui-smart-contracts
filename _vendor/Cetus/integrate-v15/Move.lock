@@ -17,21 +17,21 @@ manifest_digest = "CD547CB1ACCE0880C835DAED2D8FFCB91D56C833AE5240D3AA5B918398263
 deps = { MoveStdlib = "MoveStdlib" }
 
 [pinned.mainnet.cetus_clmm]
-source = { local = "../clmm-v15" }
+source = { local = "../clmm-v16" }
 use_environment = "mainnet"
-manifest_digest = "F7C63F1ECF575145EBED2E2DBEEDFDFA65654D819BFD3482A0E92BF63E87668A"
+manifest_digest = "285D5DCA7DA252739A589E46B718BF8D9846EC36A770430CA7B4E116694DBC6A"
 deps = { integer_mate = "integer_mate", move_stl = "move_stl", std = "MoveStdlib", sui = "Sui" }
 
 [pinned.mainnet.cetus_farming]
 source = { local = "../farming-v9" }
 use_environment = "mainnet"
-manifest_digest = "5526A83024292FEE99665F1A8EE5594194A3A954E25D2BE067880D94DA6077BE"
+manifest_digest = "7C66003FE6AAE1FC1D1C5618F21FE5F80C901171F5CA2CF165E54EB6F17D564E"
 deps = { cetus_clmm = "cetus_clmm", integer_mate = "integer_mate", move_stl = "move_stl", std = "MoveStdlib", sui = "Sui" }
 
 [pinned.mainnet.cetus_integrate]
 source = { root = true }
 use_environment = "mainnet"
-manifest_digest = "F053B6D596EC9C342776F0064F163683F050A307BF5232544E4FFAF93122C9A6"
+manifest_digest = "EF4D50213EBD733EA7EC81EAD8D7C107BF57E23C8DAC343F6769CEF21BA258EC"
 deps = { cetus_clmm = "cetus_clmm", cetus_farming = "cetus_farming", integer_mate = "integer_mate", move_stl = "move_stl", std = "MoveStdlib", sui = "Sui" }
 
 [pinned.mainnet.integer_mate]
@@ -41,7 +41,7 @@ manifest_digest = "E41BBD67BE8940D26C79D78B028477EF5B33BA217A1282C78ACB344CF8A5E
 deps = { std = "MoveStdlib", sui = "Sui" }
 
 [pinned.mainnet.move_stl]
-source = { local = "../move-stl-v5" }
+source = { local = "../move-stl-v6" }
 use_environment = "mainnet"
 manifest_digest = "E41BBD67BE8940D26C79D78B028477EF5B33BA217A1282C78ACB344CF8A5ECF6"
 deps = { std = "MoveStdlib", sui = "Sui" }
@@ -59,21 +59,21 @@ manifest_digest = "7AFB66695545775FBFBB2D3078ADFD084244D5002392E837FDE21D9EA1C6D
 deps = { MoveStdlib = "MoveStdlib" }
 
 [pinned.testnet.cetus_clmm]
-source = { local = "../clmm-v15" }
+source = { local = "../clmm-v16" }
 use_environment = "testnet"
-manifest_digest = "AA1E11CF782D4544DCB978407AF89B5DF9851B2ECF80E93B2D30FBA628682A8C"
+manifest_digest = "40CC02F69DA80EFC00E7A204752DFC2DE90CD685C445E275A958ED29C8016B0D"
 deps = { integer_mate = "integer_mate", move_stl = "move_stl", std = "MoveStdlib", sui = "Sui" }
 
 [pinned.testnet.cetus_farming]
 source = { local = "../farming-v9" }
 use_environment = "testnet"
-manifest_digest = "07FA3E0494D6B4354625819F0B26BEEB7D77A844155C10E1D26126E2175E26E6"
+manifest_digest = "C6A49E2146374E2340498884343F89CA7F620E11C7571F37DABFFB5A893B0A11"
 deps = { cetus_clmm = "cetus_clmm", integer_mate = "integer_mate", move_stl = "move_stl", std = "MoveStdlib", sui = "Sui" }
 
 [pinned.testnet.cetus_integrate]
 source = { root = true }
 use_environment = "testnet"
-manifest_digest = "F6CFB08A1CA96D6A80AAA106F32DA8046C5756B32D02FE6C21CF8C98287A15F5"
+manifest_digest = "926AA6607164070564668D34B55FBB7C41BDDE99D73B7B1DEDD000182AC5C1E7"
 deps = { cetus_clmm = "cetus_clmm", cetus_farming = "cetus_farming", integer_mate = "integer_mate", move_stl = "move_stl", std = "MoveStdlib", sui = "Sui" }
 
 [pinned.testnet.integer_mate]
@@ -83,7 +83,7 @@ manifest_digest = "5745706258F61D6CE210904B3E6AE87A73CE9D31A6F93BE4718C442529332
 deps = { std = "MoveStdlib", sui = "Sui" }
 
 [pinned.testnet.move_stl]
-source = { local = "../move-stl-v5" }
+source = { local = "../move-stl-v6" }
 use_environment = "testnet"
 manifest_digest = "5745706258F61D6CE210904B3E6AE87A73CE9D31A6F93BE4718C442529332A87"
 deps = { std = "MoveStdlib", sui = "Sui" }
